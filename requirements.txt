@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+joblib
+streamlit
+nltk
+transformers
+torch
+xgboost
